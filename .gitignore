@@ -1,0 +1,11 @@
+*.nc
+*.log
+.ipynb_checkpoints/
+__pycache__/
+
+# figures (regenerable); remove these lines if you want them tracked
+*.png
+*.gif
+classification/
+overview/
+stress/
